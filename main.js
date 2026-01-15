@@ -1,1 +1,1 @@
-console.log("to jest konsola w przeglądarce");
+console.log("to jest konsola w Chrome");
